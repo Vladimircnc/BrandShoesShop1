@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrandShoesShop | Магазин брендовой обуви</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="#" id="home-link">Brand<span>ShoesShop</span></a>
+            </div>
+            <nav class="nav-links">
+                <a href="#" id="home-link-nav" class="active"><i class="fas fa-home"></i> Главная</a>
+                <a href="#" id="catalog-link" class="nav-item"><i class="fas fa-th"></i> Каталог</a>
+                <a href="#" id="support-link" class="nav-item"><i class="fas fa-headset"></i> Поддержка</a>
+                <a href="#" id="profile-link" class="nav-item"><i class="fas fa-user-circle"></i> Профиль</a>
+                <a href="#" id="cart-link" class="nav-item"><i class="fas fa-shopping-bag"></i> Корзина <span id="cart-count" style="background:#e0e0e0; padding:2px 8px; border-radius:20px; font-size:13px;">0</span></a>
+                <a href="#" id="reg-link" class="reg-btn nav-item"><i class="fas fa-pen"></i> Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Главная страница -->
+        <section id="home-page" class="page active-page">
+            <h1>Новые поступления BrandShoesShop</h1>
+            <div class="sneaker-grid" id="home-sneakers"></div>
+        </section>
+
+        <!-- Каталог -->
+        <section id="catalog-page" class="page">
+            <h1>Каталог брендовой обуви</h1>
+            <div class="sneaker-grid" id="catalog-sneakers"></div>
+        </section>
+
+        <!-- Поддержка -->
+        <section id="support-page" class="page">
+            <h1>Поддержка клиентов</h1>
+            <div class="support-container">
+                <div class="chat-container">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message support">
+                            <div class="message-bubble">Здравствуйте! Чем можем помочь?</div>
+                            <div class="message-time">10:00</div>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <input type="text" id="chat-input" placeholder="Напишите сообщение...">
+                        <button id="send-chat-btn">Отправить</button>
+                    </div>
+                </div>
+                <div class="faq-container">
+                    <h3 style="margin-bottom: 15px;">Часто задаваемые вопросы</h3>
+                    <div class="faq-item">
+                        <div class="faq-question">❓ Как вернуть товар?</div>
+                        <div class="faq-answer">В течение 14 дней с момента покупки.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">❓ Есть ли доставка по России?</div>
+                        <div class="faq-answer">Да, во все регионы бесплатно от 5000₽.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">❓ Как узнать размер?</div>
+                        <div class="faq-answer">Воспользуйтесь таблицей размеров.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">❓ Где оригинал?</div>
+                        <div class="faq-answer">100% подлинность, сертификаты.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Профиль -->
+        <section id="profile-page" class="page">
+            <h1>Профиль клиента</h1>
+            <div class="profile-container">
+                <div class="profile-sidebar">
+                    <div class="profile-avatar"><i class="fas fa-user-circle"></i></div>
+                    <h3 id="profile-name">Алексей Иванов</h3>
+                    <p id="profile-email">aleksey.ivanov@email.com</p>
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">12</div>
+                            <div class="stat-label">Заказов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">5</div>
+                            <div class="stat-label">Брендов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">★</div>
+                            <div class="stat-label">Premium</div>
+                        </div>
+                    </div>
+                    <ul class="profile-menu">
+                        <li><i class="fas fa-box"></i> Мои заказы</li>
+                        <li><i class="fas fa-heart"></i> Избранное (3)</li>
+                        <li><i class="fas fa-map-pin"></i> Адреса доставки</li>
+                        <li><i class="fas fa-gem"></i> Бонусы: 450 баллов</li>
+                    </ul>
+                </div>
+                <div class="profile-main">
+                    <div class="order-history">
+                        <h4>Последние заказы</h4>
+                        <div id="order-list">
+                            <div class="order-item">
+                                <div class="order-item-left">
+                                    <div><strong>Nike Air Max</strong></div>
+                                    <span>Заказ №2345 от 15.03.2025</span>
+                                </div>
+                                <div>12 490 ₽</div>
+                            </div>
+                            <div class="order-item">
+                                <div class="order-item-left">
+                                    <div><strong>Adidas Ultraboost</strong></div>
+                                    <span>Заказ №2344 от 02.03.2025</span>
+                                </div>
+                                <div>15 990 ₽</div>
+                            </div>
+                            <div class="order-item">
+                                <div class="order-item-left">
+                                    <div><strong>New Balance 993</strong></div>
+                                    <span>Заказ №2330 от 18.02.2025</span>
+                                </div>
+                                <div>18 790 ₽</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Корзина -->
+        <section id="cart-page" class="page">
+            <h1>Корзина</h1>
+            <div class="cart-items" id="cart-items-container"></div>
+        </section>
+
+        <!-- Регистрация -->
+        <section id="reg-page" class="page">
+            <h1>Регистрация</h1>
+            <div class="reg-form">
+                <form id="register-form">
+                    <div class="form-group">
+                        <label>Имя и фамилия</label>
+                        <input type="text" id="fullname" placeholder="Иван Иванов" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="email" placeholder="hello@brandshoes.shop" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Пароль</label>
+                        <input type="password" id="password" placeholder="минимум 6 символов" required minlength="6">
+                    </div>
+                    <button type="submit" class="submit-reg">Зарегистрироваться</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 BrandShoesShop — Всемирная сеть магазинов брендовой обуви.</p>
+        </div>
+    </footer>
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <h2>Оплата заказа</h2>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label>Номер карты</label>
+                    <input type="text" placeholder="0000 0000 0000 0000" required>
+                </div>
+                <div class="form-group">
+                    <label>Срок действия</label>
+                    <input type="text" placeholder="MM/YY" required>
+                </div>
+                <div class="form-group">
+                    <label>CVV</label>
+                    <input type="password" placeholder="***" maxlength="3" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="button" id="cancel-payment">Отмена</button>
+                    <button type="button" id="submit-payment" class="pay-submit">Оплатить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Подключение JS файлов -->
+    <script src="main.js"></script>
+    <script src="catalog.js"></script>
+    <script src="cart.js"></script>
+    <script src="profile.js"></script>
+    <script src="support.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>
